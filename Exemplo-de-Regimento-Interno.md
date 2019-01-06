@@ -1,4 +1,5 @@
 REGIMENTO INTERNO BYTECORACAO
+
 BYTE CORAÇÃO
 
 Pelo presente instrumento, a BYTE CORAÇÃO, associação civil, de direito privado, sem fins lucrativos e econômicos, com sede e foro no município de Curitiba, Estado do PR à Rua Marechal Floriano Peixoto, 7401 – Boqueirão, Curitiba PR – CEP 81670-000, que tem como missão a promoção do desenvolvimento social e econômico, executar ações de interação entre as áreas da economia criativa com o propósito de promover e difundir a cultura empreendedora, fomentando e incrementando o empreendedorismo nessa área, regida pelo Estatuto aprovado pela Assembleia Geral dos Associados em 27 de novembro de 2014, através de seus representantes legais, constitui seu REGIMENTO INTERNO conforme artigo 4o. do Estatuto.
