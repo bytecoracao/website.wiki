@@ -4,7 +4,7 @@ BYTE CORAÇÃO
 
 Da Denominação, Sede e Fins
 
-Artigo 1º – A BYTE CORAÇÃO, também designada pela sigla BYTECORACAO, é uma associação civil, de direito privado, sem fins lucrativos e econômicos, com sede e foro no município de Curitiba, Estado do PR à Rua Pedro Osório Filho, 555 – Vila Nova Cachoeirinha, São Paulo SP – CEP 02614-000, que tem como missão a promoção do desenvolvimento social e econômico, executar ações de interação entre as áreas da economia criativa com o propósito de promover e difundir a cultura empreendedora, fomentando e incrementando o empreendedorismo nessa área.
+Artigo 1º – A BYTE CORAÇÃO, também designada pela sigla BYTECORACAO, é uma associação civil, de direito privado, sem fins lucrativos e econômicos, com sede e foro no município de Curitiba, Estado do PR à Rua Marechal Floriano Peixoto, 7401 – Boqueirão, Curitiba PR – CEP 81670-000, que tem como missão a promoção do desenvolvimento social e econômico, executar ações de interação entre as áreas da economia criativa com o propósito de promover e difundir a cultura empreendedora, fomentando e incrementando o empreendedorismo nessa área.
 Parágrafo Único – A associação terá duração por tempo indeterminado e não fará qualquer discriminação de raça, cor, gênero ou religião.
 
 Artigo 2º – A BYTE CORAÇÃO tem por finalidades:
@@ -104,7 +104,7 @@ e. Deliberar sobre a extinção da associação.
 
 Artigo 14 – A Assembleia Geral se reunirá ordinariamente duas vezes por ano, no primeiro e quarto trimestres, e extraordinariamente sempre que necessário.
 
-Artigo 15 – A convocação da Assembleia Geral será feita por meio de edital publicado no site da instituição (www.recbrasil.com.br), por boletim eletrônico ou e-mail enviado aos associados ou por qualquer outro meio eficiente, com antecedência mínima de 10 (dez) dias.
+Artigo 15 – A convocação da Assembleia Geral será feita por meio de edital publicado no site da instituição (www.bytecoracao.ong.br), por boletim eletrônico ou e-mail enviado aos associados ou por qualquer outro meio eficiente, com antecedência mínima de 10 (dez) dias.
 Parágrafo Único – A Assembleia Geral se instalará em primeira convocação com a maioria absoluta dos associados presentes e, em segunda convocação, meia hora depois, com qualquer número de associados presentes.
 
 Artigo 16 – Todas as deliberações da Assembleia Geral deverão ser aprovadas pela maioria simples dos votos dos associados presentes.
@@ -190,4 +190,5 @@ Artigo 37 – A associação pode remunerar os membros de seu Conselho Diretor q
 Artigo 38 – Os casos omissos serão resolvidos pelo Conselho Diretor e referendados pela Assembleia Geral.
 
 Artigo 39 – Este Estatuto entrará em vigor na data de sua aprovação.
-São Paulo, 27 de novembro de 2014
+
+Curitiba, 6 de janeiro de 2018
