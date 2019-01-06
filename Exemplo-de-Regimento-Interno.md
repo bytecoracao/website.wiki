@@ -69,7 +69,7 @@ Parágrafo Único – Não poderão se candidatar a cargos eletivos do Conselho 
 
 Art. 10 – Após a votação da pauta prevista em edital de convocação, qualquer matéria poderá ser apreciada pela Assembleia Geral, desde que encaminhada ao Presidente antes do início dos trabalhos. Caso seja necessária uma votação para a matéria, deverá ser pautada em próxima Assembleia.
 
-Parágrafo 1º. A convocação da Assembleia Geral Ordinária ou Extraordinária far-se-á por iniciativa do Conselho Diretor, através de edital com a Ordem do Dia, publicado no site www.recbrasil.com.br e nas mídias sociais com antecedência mínima de 15 (quinze) dias, sem prejuízo da correspondência por endereço eletrônico e convocatória expedida aos associados.
+Parágrafo 1º. A convocação da Assembleia Geral Ordinária ou Extraordinária far-se-á por iniciativa do Conselho Diretor, através de edital com a Ordem do Dia, publicado no site www.bytecoracao.ong.br e nas mídias sociais com antecedência mínima de 15 (quinze) dias, sem prejuízo da correspondência por endereço eletrônico e convocatória expedida aos associados.
 
 Parágrafo 2°. A Assembleia Geral reunir-se-á ordinariamente 2 (duas) vezes por ano, nos meses de Março e Agosto, e extraordinariamente sempre que se julgar necessário.
 
@@ -101,7 +101,7 @@ Art. 18 – Os associados poderão contribuir financeiramente e de forma volunt�
 
 Art. 19  – É dever de todo associado colaborador contribuir com produtos e serviços para atender a missão e objetivos da BYTE CORAÇÃO e conforme Termo de Compromisso assinado quando de sua adesão à instituição.
 
-Parágrafo 1º – O associado colaborador pessoa física deve assinar o Termo de Compromisso on-line – disponível no site www.recbrasil.com.br, dando ciência ao conhecimento do estabelecido no Estatuto e Regimento Interno também disponíveis no site.
+Parágrafo 1º – O associado colaborador pessoa física deve assinar o Termo de Compromisso on-line – disponível no site www.bytecoracao.ong.br, dando ciência ao conhecimento do estabelecido no Estatuto e Regimento Interno também disponíveis no site.
 
 Parágrafo 2º – O associado colaborador pessoa jurídica deve ter o Termo de Compromisso assinado por um dos seus sócios e/ou representantes legais dando ciência ao conhecimento do estabelecido no Estatuto e Regimento Interno.
 
@@ -138,7 +138,7 @@ Art. 26 – Constituirão recursos da BYTE CORAÇÃO:
 As quantias que a BYTE CORAÇÃO vier a receber em virtude do exercício de suas atividades incluindo verbas oriundas das atividades que seus associados colaboradores vierem a executar onde a logomarca da BYTE CORAÇÃO seja utilizada como apoio institucional;
 Parágrafo 1º – Deverá ser revertido para a BYTE CORAÇÃO, a porcentagem de 10% (dez porcento) do valor bruto apurado para os apoios institucionais para ações e atividades de seus associados colaboradores onde houver qualquer tipo de resultado financeiro;
 
-Parágrafo 2º – Em contrapartida pelo apoio institucional, a BYTE CORAÇÃO  se obriga a divulgar as ações e atividades de seus associados colaboradores em seu site www.recbrasil.com.br e em suas mídias virtuais;
+Parágrafo 2º – Em contrapartida pelo apoio institucional, a BYTE CORAÇÃO  se obriga a divulgar as ações e atividades de seus associados colaboradores em seu site www.bytecoracao.ong.br e em suas mídias virtuais;
 
 II.  As quantias recebidas voluntariamente dos associados;
 
@@ -192,7 +192,7 @@ Art. 33 – O presente Regimento Interno poderá ser parcial ou totalmente modif
 
 Parágrafo Único.   A alteração deverá ser proposta por, no mínimo, 2/3 do Conselho Diretor, e será distribuída ao Conselho Fiscal com antecedência mínima de 15 (quinze) dias antes da data da reunião para deliberação, período em que deverão apreciar a matéria, podendo  propor emendas.
 
-O texto deste Regimento foi aprovado em Assembleia Geral realizada em seis de março de dois mil e quinze, nas instalações do Condomínio Conjunto Nacional, localizado à Avenida Paulista, 2073, 2o. subsolo, cuja lista de presença encontra-se arquivada, bem como, ata de reunião correspondente, na sede da BYTE CORAÇÃO.
+O texto deste Regimento foi aprovado em Assembleia Geral realizada em seis de janeiro de dois mil e dezenove, nas instalações do Condomínio Conjunto Nacional, localizado à Rua Marechal Floriano Peixoto, 7401 – Boqueirão, Curitiba PR – CEP 81670-000, cuja lista de presença encontra-se arquivada, bem como, ata de reunião correspondente, na sede da BYTE CORAÇÃO.
 
  
 
