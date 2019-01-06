@@ -192,3 +192,12 @@ Artigo 38 – Os casos omissos serão resolvidos pelo Conselho Diretor e referen
 Artigo 39 – Este Estatuto entrará em vigor na data de sua aprovação.
 
 Curitiba, 6 de janeiro de 2018
+
+
+________________________________________
+Presidente
+Fulano da Silva
+
+________________________________
+Advogado
+Beltrano da Silva
