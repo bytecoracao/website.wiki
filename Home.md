@@ -7,6 +7,7 @@
 
 **O que não fazemos**
 
+- Softwares sob encomenda
 - Manutenção de equipamentos
 - Instalação de softwares
 - Aulas de programação
