@@ -1,6 +1,10 @@
+**Quem somos**
+
+Somos gente interessada em melhorar o mundo por meio de desenvolvimento de softwares, a nossa vocação.
+
 **O que fazemos**
 
-- Softwares e tecnologia para as seguintes áreas:
+- Softwares e tecnologia em:
   - Saúde
   - Educação
   - Prefeituras
