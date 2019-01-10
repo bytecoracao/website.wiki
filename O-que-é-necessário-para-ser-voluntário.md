@@ -1,4 +1,4 @@
-Um voluntário precisa
+Um voluntário precisa ter:
 
 - Espirito de equipe: buscar ter um bom relacionamento de colaboração com os outros participantes do projeto
 - Senso de dono: pensar sempre na qualidade do projeto
