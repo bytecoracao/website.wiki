@@ -7,10 +7,21 @@
 
 **Lembre-se que esse trabalho é voluntário. Não podemos cobrir as suas despesas ou horas dedicadas**
 
-***
+> Isso não significa que o INSTITUTO não possa gerar receitas. Somos uma entidade sem fins lucrativos, ou seja, o resultado do exercício em caso de superávit (ou déficit, quando for o caso) é integralmente revertido para o desenvolvimento das atividades da entidade ou para o incremento de seu ativo imobilizado, não podendo ser distribuído. Nosso foco não está na obtenção de lucro, mas na prestação do serviço. Assim, qualquer arrecadação deve ser revertida para ampliar a atuação da entidade, melhorar a qualidade atual e ou para a geração de novos projetos ou produtos com a mesma finalidade.
 
-## Isso não significa que o INSTITUTO não possa gerar receitas
+## Como a gente te ajuda
 
-Somos uma entidade sem fins lucrativos, ou seja, o resultado do exercício em caso de superávit (ou déficit, quando for o caso) é integralmente revertido para o desenvolvimento das atividades da entidade ou para o incremento de seu ativo imobilizado, não podendo ser distribuído.
+- Criamos e disponibilizamos guias de passo a passo para facilitar o seu trabalho;
+- Respondemos dúvidas e fornecemos orientações aos voluntários;
+- Disponibilizamos documentos e apresentações para ajudar em reuniões com diretores e responsáveis por locais que possam abrigar novos chapters;
+- Organizamos encontros regionais para que haja troca de experiência entre voluntários e atividades locais;
 
-Nosso foco não está na obtenção de lucro, mas na prestação do serviço. Assim, qualquer arrecadação deve ser revertida para ampliar a atuação da entidade, melhorar a qualidade atual e ou para a geração de novos projetos ou produtos com a mesma finalidade.
+**Links**
+
+- https://www.codeclubbrasil.org.br/voluntariado/
+- https://euresolvo.org.br/?gclid=CjwKCAiA99vhBRBnEiwAwpk-uGFYuDLTgTiE-w0A6_woHsgMljWp6I9sgVXBgDumgl1woKlV-ms-RhoCemoQAvD_BwE
+- https://www.atados.com.br/vaga/voluntarios-de-ti
+- https://www.profissionaisti.com.br/2015/04/desenvolvedores-devem-ser-tratados-como-voluntarios/
+- https://voluntariosbradesco.v2v.net/pages/2150-voluntariado-digital-o-voluntariado-que-cabe-na-rotina
+- https://www.napratica.org.br/beneficios-do-trabalho-voluntario-carreira/
+- https://www.digai.com.br/2015/07/como-ser-voluntario-sem-sair-de-casa/
