@@ -16,6 +16,18 @@
 - Disponibilizamos documentos e apresentações para ajudar em reuniões com diretores e responsáveis por locais que possam abrigar novos chapters;
 - Organizamos encontros regionais para que haja troca de experiência entre voluntários e atividades locais;
 
+## Benefícios para você
+
+- Você vai desempenhar um papel importante ao contribuir com a sociedade em áreas sensíveis como saúde e educação, entre outros;
+- As competências desempenhadas atuando com o INSTITUTO vão contribuir para que seu currículo fique ainda mais atrativo;
+- Se você está começando a aprender a programar, será uma divertida maneira de praticar suas habilidades de codificação;
+
+**Pronto para começar?**
+
+[Clique aqui para se cadastrar como voluntário](https://www.bytecoracao.org.br/cadastro)
+
+***
+
 **Links**
 
 - https://www.codeclubbrasil.org.br/voluntariado/
