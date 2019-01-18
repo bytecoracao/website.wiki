@@ -4,10 +4,7 @@ Somos gente interessada em melhorar o mundo por meio de desenvolvimento de softw
 
 **O que fazemos**
 
-- Softwares e tecnologia em:
-  - Saúde
-  - Educação
-  - Prefeituras
+- Softwares e tecnologia para as áreas de **saúde, educação e governo**.
 
 **O que não fazemos**
 
